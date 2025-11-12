@@ -1,0 +1,157 @@
+What is Python?
+A programming language. 
+________________________________________
+High Level Language. HLL.
+(Human Understandable)
+Simple Language. 
+Syntax is also easy to understand.
+Example: print("Hello World")
+Assembly Level Language: ALL
+Registers....
+A = 5
+B = 6
+Add = A + B
+Machine Level Language: 
+MLL
+Zero's and One's (0,1) (Binary)
+0100100001111111010010
+Machine Understandable .
+________________________________________________
+Why Python?
+One lac 60 thousand plus Libraries. 
+Django, Flask (Web development)
+API's : HTML, Requests, Scrapy, BS4, Selenium. 
+Machine Learning: 
+Data Science: NumPy, Pandas, Matplotlib, Seaborn etc.
+Turtle library. 
+Diabetes prediction model.
+Heart Attack Model.
+Plant Disease model
+Plant Insecticides Model.
+Cyber security
+Socket.
+Tunnel
+Scrapy
+BS4
+__________________________________________________
+Why Learn the Python?
+Its simple, powerful, used by big companies.
+__________________________________________________
+Installation of Python: 
+Haroon Khawaja. 
+Anaconda 
+VS Code
+__________________________________________________
+Interpreter VS Compiler:
+Interpreter: 
+Line by Line Code (Read and output)
+but stops when the error encounter.
+have no idea when the other error may encounter.
+
+Compiler:
+Read the code as a whole. 
+and counts the number of errors.
+Execution first then output. 
+__________________________________________________
+Why the interpreter is faster than Compiler?
+__________________________________________________
+Basic Syntax.
+The set of rules which is used by the programmer to write the code or script or program.
+Variables (Its the container to store some values). and its writing method.
+Data Types. (Int, floating, complex, boolean etc)
+input/output.
+input --> str, int, float etc
+print
+return statement.
+Operators: Signs (+, -,*,/><>=<= etc)
+Logical Operators/ Arithmetical operators.
+Control Flows
+If-else statements.
+Match Cases 
+Break/Continue: Break the existence loop.
+skips the loops on which portion.
+Make decision in the code.
+Loops:
+for loops
+While Loops 
+For loops and while loop?
+___________________________________________________
+Data Structure: 
+List = []
+tuple = ()
+dictionaries = {"Key" : "Value"}
+Sets = {}
+Comprehensions
+____________________________________________________
+Functions: Scripting etc.
+
+A block of code which reused by the programmer.
+print/return.
+
+Lambda Function. --> Anonymous Function -> Unknown Function --> One liner function.
+____________________________________________________
+File Handling: 
+Reading and writing in different files having different extensions.
+.txt, .pdf, .jpeg, .png, .csv, .xlsx etc.
+Exceptional handling or error handling: 
+How to bypass the error?
+Try/Except and finally block
+Custom exception: (Try/ Except block)
+Zero Division Error (Division by zero is not possible)
+
+Debugging:
+Modules and packages and libraries and frameworks.
+OOP (Object oriented Programing):
+Classes and objects: Task.
+Inheritance: How to used the characteristics of the parent class in child class?
+Polymorphism: How to utilize the function or operator or built-in functions in your code for different purpose.
+Encapsulation: It is used to hide the unusual data from the user. 
+ 
+Abstraction: Used for showing only the necessary information.
+
+
+Private, Public and protected (Self Parameter)
+____________________________________________________
+Advance Data Structure: 
+Make a list in a quick way.
+____________________________________________________
+Generators: returning the items or output one by one.
+Decorators: something like modifying your function behavior for some other purpose without changing its code. 
+Transformers. 
+Collections: Counter, default dictionaries.
+____________________________________________________
+API's: HTTP Requests, XML Library, BS4, Selenium etc. 
+Json format for exchanging the data.
+____________________________________________________
+Databases: Link the python with databases (MYSQL, SQLite etc.)
+Web development: (Stream lit library)
+Routing Templates: (URLs and pages)
+Testing: Unit Test.
+Checking that the small parts of the code works or not.
+Pytest library:
+NumPy
+Pandas (Pyspark)
+Matplotlib and seaborn
+Deployment of the model
+Community: Contribute to the public projects.
+Kaggle platform.
+___________________________________________________
+Test: 20 MCQs
+Scenario base question.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
